@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #eb9305;
+  --color-primaryDark: #e86f00;
+  --color-lightOrange: #f1dafb;
+  --color-darkGray: #1a1f25;
+  --color-lightGray: #272c35;
+}
+
+@layer components{
+  .container {
+    @apply mx-auto px-4 sm:px-8
+  }
+}
+
+@layer utilities {
+  .img-shadow{
+    filter:drop-shadow(40px 50px 25px #0f1115)
+  }
+  .img-shadow2{
+    filter:drop-shadow(10px 30px 15px #3030307a) 
+  }
+  .input-style{
+    @apply px-4 py-2 border border-gray-400 rounded-md
+  }
+  .primary-btn {
+    @apply px-4 py-2 bg-primary text-white rounded-md hover:bg-primaryDark cursor-pointer
+  }
+}
