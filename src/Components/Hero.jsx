@@ -18,7 +18,7 @@ const Hero = () => {
 
   return (
     <main style={bgImage}>
-        <section className='relative min-h-[750px] w-full h-screen'>
+        <section className='relative min-h-[750px] w-full md:h-screen'>
             <div className="container">
                 {/* Navbar Section */}
                 <Navbar sideBar={sideBar} setSideBar={setSideBar}/>
