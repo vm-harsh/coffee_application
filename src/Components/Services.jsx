@@ -35,16 +35,15 @@ const Services = () => {
             type:"spring",
             stiffness:150,
             damping:10,
-            ease:"easeInOut",
-            delay:0.4
         }}
     };
 
     const containerVariants = {
-        hidden: {opacity:1},
-        visible: {opacity:1, transition:{
-            delay:0.6,
-            staggerChildren:0.4
+        hidden: {},
+        visible: {
+            transition:{
+            staggerChildren:0.4,
+            delayChildren:0.6,
         }}
     }
   return (
@@ -73,10 +72,7 @@ const Services = () => {
         className='grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8'>
             {servicesData.map((service,key) => (
                 <motion.div 
-                variants={cardVariants} 
-                initial={"hidden"}
-                whileInView={"visible"}
-                viewport={{amount:0.8}}
+                variants={cardVariants}
                 className='text-center space-y-7 p-4'>
                     <img className='img-shadow2 max-w-[200px] mx-auto hover:scale-110 duration-300 cursor-pointer' src={service.image} alt='coffee_image'/>
                     <div className='space-y-2 leading-tight'>
